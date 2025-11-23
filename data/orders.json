@@ -1,0 +1,10 @@
+[
+  { "id": "ORD-123", "customer": "Alice", "status": "shipped", "total": 120.5 },
+  { "id": "ORD-456", "customer": "Bob", "status": "processing", "total": 85.0 },
+  {
+    "id": "ORD-789",
+    "customer": "Charlie",
+    "status": "delivered",
+    "total": 200.0
+  }
+]
